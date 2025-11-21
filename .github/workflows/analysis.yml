@@ -20,7 +20,7 @@ jobs:
           echo "::debug::this is a debug message"
           echo "Example Title" >> "${GITHUB_STEP_SUMMARY}"
           echo "Example Summary" >> "${GITHUB_STEP_SUMMARY}"
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - name: Sleep for 120 seconds
         run: sleep 120
       - name: Install linter
